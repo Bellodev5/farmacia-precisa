@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/assets/iconPRECISA.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRECISA - Farmácia de Manipulação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3fa504",                
+              "primary-dark": "#318403",        
+              "primary-light": "#66c733",
+
+              secondary: "#133c3e",              
+              "secondary-dark": "#0d2b2d",
+              "secondary-light": "#1f5d60",
+
+              tertiary: "#003639",               
+              "tertiary-light": "#0a4d51",
+
+              "background-light": "#f6fff3",
+              "background-dark": "#0e2223",
+
+              "surface-light": "#ffffff",
+              "surface-dark": "#102b2d",
+
+              "text-light": "#0f1f1f",
+              "text-dark": "#e7f8f8",
+
+              "subtle-light": "#5f7161",
+              "subtle-dark": "#9eb4ac",
+            },
+
+            fontFamily: {
+              display: ["MuseoModerno", "sans-serif"],
+            },
+
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
