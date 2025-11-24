@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import logo from "/assets/iconPRECISAcolor.png"
+import logo from "/assets/formulareICON.png"
 
 const Header = ({ darkMode, toggleDarkMode }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -13,11 +13,13 @@ const Header = ({ darkMode, toggleDarkMode }) => {
   }
 
   return (
+
+
     <header className="bg-surface-light dark:bg-surface-dark shadow-sm sticky top-0 z-50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-24">
           <div className="flex items-center space-x-3 flex-shrink-0">
-            <img src={logo} alt="Fórmula Precisa" className="w-16 h-16 md:w-20 md:h-20 lg:w-24 lg:h-24" />
+            <img src={logo} alt="FormulAre" className="w-16 h-16 md:w-20 md:h-20 lg:w-24 lg:h-24" />
           </div>
           
           <nav className="hidden md:flex items-center justify-center flex-1 space-x-10 mx-8">
@@ -25,12 +27,12 @@ const Header = ({ darkMode, toggleDarkMode }) => {
             <a href="#servicos" className="text-text-light dark:text-text-dark hover:text-primary transition-colors font-medium text-lg">Serviços</a>
             <a href="#lojas" className="text-text-light dark:text-text-dark hover:text-primary transition-colors font-medium text-lg">Lojas</a>
             <a href="#depoimentos" className="text-text-light dark:text-text-dark hover:text-primary transition-colors font-medium text-lg">Depoimentos</a>
-            <a href="#contato" className="text-text-light dark:text-text-dark hover:text-primary transition-colors font-medium text-lg">Contato</a>
+            
           </nav>
           
           <div className="hidden md:flex items-center space-x-4 flex-shrink-0">
             <a 
-              href="https://wa.me/555331998107?text=Olá! Gostaria de fazer um orçamento." 
+              href="https://wa.me/5553984027907?text=Olá! Gostaria de fazer um orçamento." 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-primary hover:bg-primary-dark text-white font-bold py-3 px-6 rounded-lg transition-colors flex items-center shadow-lg hover:shadow-xl text-lg"
@@ -58,11 +60,11 @@ const Header = ({ darkMode, toggleDarkMode }) => {
             <a href="#servicos" className="text-text-light dark:text-text-dark hover:text-primary transition-colors text-lg font-medium py-2" onClick={closeMobileMenu}>Serviços</a>
             <a href="#lojas" className="text-text-light dark:text-text-dark hover:text-primary transition-colors text-lg font-medium py-2" onClick={closeMobileMenu}>Lojas</a>
             <a href="#depoimentos" className="text-text-light dark:text-text-dark hover:text-primary transition-colors text-lg font-medium py-2" onClick={closeMobileMenu}>Depoimentos</a>
-            <a href="#contato" className="text-text-light dark:text-text-dark hover:text-primary transition-colors text-lg font-medium py-2" onClick={closeMobileMenu}>Contato</a>
+            
             
             <div className="pt-6 border-t border-gray-200 dark:border-gray-700">
               <a 
-                href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um orçamento." 
+                href="https://wa.me/5553984027907?text=Olá! Gostaria de fazer um orçamento." 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-primary hover:bg-primary-dark text-white font-bold py-3 px-6 rounded-lg transition-colors flex items-center justify-center shadow-lg text-lg"

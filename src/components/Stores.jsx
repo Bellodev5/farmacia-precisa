@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import imagemFarmacia from '/assets/imagemFarmaciaFisica.png'
+import imagemFarmacia from '/assets/farmaciaExemplo.jpg'
 
 const Stores = () => {
   const [imageError, setImageError] = useState(false)
@@ -24,7 +24,6 @@ const Stores = () => {
                   </svg>
                   <p className="text-gray-600 dark:text-gray-300">
                     Imagem não encontrada.<br/>
-                    Verifique o caminho da imagem.
                   </p>
                 </div>
               </div>
@@ -47,7 +46,7 @@ const Stores = () => {
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4 text-center lg:text-left">Nossa Localização</h3>
               <div className="rounded-lg overflow-hidden shadow-md">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3393.527508573249!2d-52.3413899242694!3d-31.763543231321895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9511b55a093062cd%3A0xe33619f458dd2cc2!2sAv.%20Dom%20Joaquim%2C%20120%20-%20Tr%C3%AAs%20Vendas%2C%20Pelotas%20-%20RS%2C%2096070-000!5e0!3m2!1spt-BR!2sbr!4v1719791234567!5m2!1spt-BR!2sbr"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3405.7388131254284!2d-52.6757884!3d-31.393764600000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95101d0e7e23a3bd%3A0xfa642d0fccfbf813!2sR.%20J%C3%BAlio%20de%20Castilhos%2C%201487%20-%20Centro%2C%20Cangu%C3%A7u%20-%20RS%2C%2096600-000!5e0!3m2!1sen!2sbr!4v1764001067885!5m2!1sen!2sbr"
                   width="100%"
                   height="200"
                   style={{ border: 0 }}
@@ -59,7 +58,7 @@ const Stores = () => {
                 ></iframe>
               </div>
               <p className="text-gray-600 dark:text-gray-300 mt-3 text-center lg:text-left">
-                Av. Dom Joaquim, 120, Loja 4 - Três Vendas, Pelotas/RS
+                Canguçu, Rua Júlio de Castilhos 1487
               </p>
             </div>
           </div>

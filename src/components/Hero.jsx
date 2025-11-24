@@ -1,5 +1,5 @@
 import React from 'react'
-import celular from "/assets/celularComLOGO.png"
+import celular from "/assets/celular.png"
 
 const Hero = () => {
   return (
@@ -21,7 +21,7 @@ const Hero = () => {
             
             <div className="mt-8">
               <a 
-                href="https://wa.me/555331998107?text=Olá! Gostaria de fazer um orçamento." 
+                href="https://wa.me/5553984027907?text=Olá! Gostaria de fazer um orçamento." 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-block bg-white text-primary font-bold py-4 px-12 rounded-lg text-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105"

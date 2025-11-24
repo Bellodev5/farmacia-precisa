@@ -13,21 +13,8 @@
   opacity: 0.1;
 }
 
-.pulse-animation {
-  animation: pulse 2s infinite;
-}
 
-@keyframes pulse {
-  0% {
-    box-shadow: 0 0 0 0 rgba(109, 40, 217, 0.7);
-  }
-  70% {
-    box-shadow: 0 0 0 10px rgba(109, 40, 217, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(109, 40, 217, 0);
-  }
-}
+
 
 .mobile-menu {
   transition: all 0.3s ease;
